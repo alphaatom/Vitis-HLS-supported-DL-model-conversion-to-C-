@@ -1,0 +1,9 @@
+#ifndef SQUEEZENET_CONFIG_H
+#define SQUEEZENET_CONFIG_H
+
+#define INPUT_HEIGHT   224
+#define INPUT_WIDTH    224
+#define INPUT_CHANNELS 3
+#define NUM_CLASSES    10
+
+#endif // SQUEEZENET_CONFIG_H
